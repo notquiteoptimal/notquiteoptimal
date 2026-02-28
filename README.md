@@ -1,16 +1,18 @@
-## Hi there 👋
+<p align="left"><strong><samp>「</samp></strong></p>
 
-<!--
-**notquiteoptimal/notquiteoptimal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+   <strong>Noah</strong><br>
+   <samp>
+      <em>Undergrad @ USYD (Co‘26)</em><br>
+      <em>Economics Honours</em>
+   </samp><br>
+</p>
+<p align="center">
+   <samp>
+      <a href="#" target="_blank">Resume</a> &#8226;
+      <a href="https://notquiteoptimal.github.io/hitchhikers-econ/" target="_blank">Website</a> &#8226;
+      <a href="#" target="_blank">Spotify</a>
+   </samp>
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="right"><strong><samp>」</samp></strong></p>
