@@ -3,7 +3,7 @@
 <p align="center">
    <strong>Noah</strong><br>
    <samp>
-      <em>Undergrad @ USYD (Co‘26)</em><br>
+      <em>Postgrad @ USYD (Co‘26)</em><br>
       <em>Economics Honours</em>
    </samp><br>
 </p>
